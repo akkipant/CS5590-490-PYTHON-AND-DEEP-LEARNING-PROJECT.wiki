@@ -11,7 +11,7 @@ Detecting facial keypoints is a very challenging problem.  Facial features vary 
 # Dataset
 
 The dataset contains images of faces of people in different angles and we have 15 points on the face. There are three points for each eye, two for each eyebrow, one for tip of the nose and 4 for lips. The CSV file has data as (x,y) coordinates on the image. The columns are names left and right for left and right part of the face.
-The image data us also stored into the CSV file and sized at 94*94pixel.
+The image data is also stored into the CSV file and sized at 94*94pixel.
 ### Here are the 15 keypoints we have in our dataset: 
 left_eye_center, right_eye_center, left_eye_inner_corner, left_eye_outer_corner, right_eye_inner_corner, right_eye_outer_corner, left_eyebrow_inner_end, left_eyebrow_outer_end, right_eyebrow_inner_end, right_eyebrow_outer_end, nose_tip, mouth_left_corner, mouth_right_corner, mouth_center_top_lip, mouth_center_bottom_lip
 <br>
